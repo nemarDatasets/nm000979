@@ -1,0 +1,99 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Matthew D. Luciw": {},
+    "Ewa Jarocka": {},
+    "Benoni B. Edin": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.c.988376",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/sdata.2014.47",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000979",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000979",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "European Union FP7",
+      "award_number": "FP7-ICT-288551",
+      "award_title": "WAY: Wearable interfaces for hAnd function recoverY"
+    },
+    {
+      "funder_name": "Swedish Research Council",
+      "award_number": "VR 2011-3128"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "SO932-2"
+    },
+    {
+      "funder_name": "German Federal Ministry of Education and Research",
+      "award_number": "16SV5840"
+    },
+    {
+      "funder_name": "German Federal Ministry of Education and Research",
+      "award_number": "01GQ0831"
+    }
+  ],
+  "title": "Luciw2014: WAY-EEG-GAL, EEG, EMG, kinematics and forces during grasp-and-lift trials",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "4.58 GB (121 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".py",
+    ".sh",
+    ".tsv"
+  ],
+  "description": "BIDS conversion of the WAY-EEG-GAL dataset, containing simultaneous 32-channel EEG, arm and hand EMG, hand and object kinematics, and contact forces from 12 right-handed participants performing cued reach, grasp and lift trials. The weight and contact surface of the lifted object changed unpredictably between trials, giving 3,528 lifts with annotated events plus an EEG-only series. The dataset supports study of the neural and muscular control of grasping and the development of brain-computer interfaces.",
+  "methods_description": "EEG was recorded with 32 ActiCap electrodes and a BrainAmp amplifier at 5 kHz and stored at 500 Hz through BCI2000. EMG was recorded from 5 right-arm muscles at 4 kHz. Polhemus FASTRAK sensors tracked position and orientation, and two ATI Nano 17 sensors measured forces and torques on the object. The systems were synchronised with a shared random signal (error of 2 ms or less). Participants lifted an object of 165, 330 or 660 g with sandpaper, suede or silk contact plates in weight, friction and mixed series.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "grasp and lift"
+    },
+    {
+      "term": "motor control"
+    },
+    {
+      "term": "kinematics"
+    },
+    {
+      "term": "grip force"
+    },
+    {
+      "term": "brain-computer interface"
+    }
+  ],
+  "source_hash": "3548336e0233c70fd440553043c33e7ee976a00b21f11aab6002909b6742bb71"
+}
