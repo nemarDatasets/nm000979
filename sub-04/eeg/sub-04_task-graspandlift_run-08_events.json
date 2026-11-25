@@ -1,0 +1,81 @@
+{
+  "onset": {
+    "Description": "Onset of the event from the first stored sample.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event; 0 marks an instant.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Name of the event.",
+    "Levels": {
+      "led_on": "The LED turns on: cue to reach for the object, grasp it and lift it.",
+      "led_off": "The LED turns off: cue to put the object back on the table.",
+      "hand_start": "The hand starts to move towards the object.",
+      "index_touch": "The index finger touches the object.",
+      "thumb_touch": "The thumb touches the object.",
+      "first_digit_touch": "The first of the two digits touches the object.",
+      "both_digit_touch": "Both digits touch the object.",
+      "index_start_load_phase": "The index finger starts to load the object (lift force starts to rise).",
+      "thumb_start_load_phase": "The thumb starts to load the object.",
+      "both_start_load_phase": "Both digits have started to load the object.",
+      "lift_off": "The object leaves the table.",
+      "grip_force_max": "Largest grip force of the lift.",
+      "load_force_max": "Largest load (lift) force of the lift.",
+      "grip_force_rate_max": "Largest rate of change of the grip force.",
+      "load_force_rate_max": "Largest rate of change of the load force.",
+      "grip_aperture_max": "Largest distance between index finger and thumb during the reach.",
+      "replace": "The object is back on the table.",
+      "index_release": "The index finger lets go of the object.",
+      "thumb_release": "The thumb lets go of the object.",
+      "both_released": "Both digits have let go of the object.",
+      "hand_stop": "The hand is back at rest."
+    }
+  },
+  "sample": {
+    "Description": "Onset of the event in samples; the first sample is 0."
+  },
+  "source_column": {
+    "Description": "Column of P.AllLifts (sourcedata, P<X>_AllLifts.mat) that holds the time of this event."
+  },
+  "lift": {
+    "Description": "Number of the lift, column Lift of P.AllLifts."
+  },
+  "weight": {
+    "Description": "Weight of the object in this lift.",
+    "Units": "g"
+  },
+  "surface": {
+    "Description": "Contact surface of the object in this lift.",
+    "Levels": {
+      "silk": "silk contact plates",
+      "suede": "suede contact plates",
+      "sandpaper": "sandpaper contact plates"
+    }
+  },
+  "weight_code": {
+    "Description": "Code of the weight in the source (column CurW).",
+    "Levels": {
+      "1": "165 g",
+      "2": "330 g",
+      "4": "660 g"
+    }
+  },
+  "surface_code": {
+    "Description": "Code of the surface in the source (column CurS).",
+    "Levels": {
+      "1": "silk",
+      "2": "suede",
+      "3": "sandpaper"
+    }
+  },
+  "series_type": {
+    "Description": "Kind of series (column BlockType of the source).",
+    "Levels": {
+      "weight": "the weight changes between lifts, sandpaper surface",
+      "friction": "the surface changes between lifts, 330 g",
+      "mixed": "weight and surface both change"
+    }
+  }
+}

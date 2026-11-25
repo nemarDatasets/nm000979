@@ -1,0 +1,36 @@
+{
+    "TaskName": "graspandlift",
+    "Manufacturer": "Brain Products",
+    "PowerLineFrequency": 50.0,
+    "SamplingFrequency": 500.0,
+    "SoftwareFilters": {
+        "Anti-aliasing low-pass of the amplifier software": {
+            "Sampled at (Hz)": 5000,
+            "Stored at (Hz)": 500
+        }
+    },
+    "RecordingDuration": 231.904,
+    "RecordingType": "continuous",
+    "EEGReference": "not stated in the paper",
+    "EEGGround": "n/a",
+    "EEGPlacementScheme": "based on the extended 10/20 system",
+    "EEGChannelCount": 32,
+    "EOGChannelCount": 0,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 5,
+    "MiscChannelCount": 44,
+    "TriggerChannelCount": 0,
+    "TaskDescription": "Reach for a small object when an LED turns on, grasp it between index finger and thumb, lift it about 5 cm, hold it until the LED turns off, put it back and return the hand to rest. Weight and contact surface of the object change between lifts without warning.",
+    "InstitutionName": "Umea University, Department of Integrative Medical Biology",
+    "ManufacturersModelName": "BrainAmp",
+    "CapManufacturer": "Brain Products",
+    "CapManufacturersModelName": "ActiCap",
+    "HardwareFilters": {
+        "Band-pass filter": {
+            "Passband (Hz)": [
+                0.016,
+                1000
+            ]
+        }
+    }
+}

@@ -1,0 +1,111 @@
+{
+ "retrieved": "2026-11-23",
+ "retrieved_by": "code/fetch.py (checksums verified against the repository's values)",
+ "source": "https://doi.org/10.6084/m9.figshare.c.988376",
+ "license": "CC BY 4.0 (figshare collection); the figshare items that hold the files are marked CC0",
+ "not_copied": [
+  "P10.zip",
+  "P2.zip",
+  "P5.zip",
+  "P6.zip",
+  "P12.zip",
+  "P7.zip",
+  "P3.zip",
+  "P8.zip",
+  "P11.zip",
+  "P1.zip",
+  "P4.zip",
+  "P9.zip"
+ ],
+ "n_files": 0,
+ "total_bytes": 0,
+ "files": [],
+ "removed_on": "2026-11-24",
+ "removed_reason": "MATLAB files in the zip archives hold the initials of the participant in the field `name`",
+ "removed_files": [
+  {
+   "file": "P10.zip",
+   "bytes": 852411764,
+   "sha256": "f28e56693af868f2bcbdedea0067040669177bc71a400b6f2a92a3b18aca7647",
+   "upstream_md5": "4037a88eedc22bc6a3cbb786ab993ac2",
+   "url": "https://ndownloader.figshare.com/files/3209492"
+  },
+  {
+   "file": "P2.zip",
+   "bytes": 949516152,
+   "sha256": "0045d03314115cb3c767a1a10042bb6556da2b9ed0853bca10fd09adfc709d9f",
+   "upstream_md5": "1bd75993ae538c35f8c403e4e5ff40e5",
+   "url": "https://ndownloader.figshare.com/files/3229304"
+  },
+  {
+   "file": "P5.zip",
+   "bytes": 842392342,
+   "sha256": "a42ad3184414959cf13855b78f318fd6a1fa1b8f72244bc8e9269d1db185ddb8",
+   "upstream_md5": "2ef0bc0c9bc2840fd28190a6fc5e9602",
+   "url": "https://ndownloader.figshare.com/files/3229313"
+  },
+  {
+   "file": "P6.zip",
+   "bytes": 862474753,
+   "sha256": "9f9343e2cea94be8aaa812b372f819c0ef24974b2181755399db7872264165ae",
+   "upstream_md5": "5cf49ca627cbc3e8ef8e3c03a180c1d3",
+   "url": "https://ndownloader.figshare.com/files/3209486"
+  },
+  {
+   "file": "P12.zip",
+   "bytes": 908902695,
+   "sha256": "f2b3240a70dd0137c04761378f2d63a5592c0d80f5082a97be5e489bfa286bba",
+   "upstream_md5": "d8e1d2bfd8cf58ceff8d9d21a7114e85",
+   "url": "https://ndownloader.figshare.com/files/3209489"
+  },
+  {
+   "file": "P7.zip",
+   "bytes": 1036731427,
+   "sha256": "a9c4862c5a152fbb4caa3e3382b6c9971c76bff48056dfcb06793782b92d767e",
+   "upstream_md5": "125e2958872b3c06aeb3b729f282482a",
+   "url": "https://ndownloader.figshare.com/files/3209501"
+  },
+  {
+   "file": "P3.zip",
+   "bytes": 743891763,
+   "sha256": "e1f34dba8e76ebffb02a93e8363e55e4cb058007e03f0c7bb9af423c3194bc4c",
+   "upstream_md5": "891bfca8516056201e5a214b2fde4558",
+   "url": "https://ndownloader.figshare.com/files/3229307"
+  },
+  {
+   "file": "P8.zip",
+   "bytes": 781620401,
+   "sha256": "2655d44aaaf1d0fa621191cc292971347feb7c2fcd281be777e7d2b4bf0a4c9b",
+   "upstream_md5": "56e39cfa3e7ea8361d51e8810fd65cb2",
+   "url": "https://ndownloader.figshare.com/files/3209504"
+  },
+  {
+   "file": "P11.zip",
+   "bytes": 888190528,
+   "sha256": "e0655b752f2c45008f02450299a0a66d55f15af0a402ba5b3ad65e81f36700fb",
+   "upstream_md5": "45b7e844786b4707f5cd0dda42ecb63a",
+   "url": "https://ndownloader.figshare.com/files/3209498"
+  },
+  {
+   "file": "P1.zip",
+   "bytes": 838738355,
+   "sha256": "edac1457bbc3ea5e8075505838c1e5cde0ff83749fa98162f63af3cdfed349dc",
+   "upstream_md5": "db738ebf022abd6826879d9afee3202c",
+   "url": "https://ndownloader.figshare.com/files/3229301"
+  },
+  {
+   "file": "P4.zip",
+   "bytes": 802120619,
+   "sha256": "6711b7848adb3b602a588ce06673ca67fff7ca83ab35a165e4dd70e8b5afe2d2",
+   "upstream_md5": "b921d5e1d82151bf00fc041419ef22e9",
+   "url": "https://ndownloader.figshare.com/files/3229310"
+  },
+  {
+   "file": "P9.zip",
+   "bytes": 832268248,
+   "sha256": "d7fd970703892ce681d3972dcca5c4f7c18863201aa9ba5caac250063f6fb959",
+   "upstream_md5": "6e3eda3b36de5c1bbf09c5432258af79",
+   "url": "https://ndownloader.figshare.com/files/3209495"
+  }
+ ]
+}

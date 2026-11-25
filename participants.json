@@ -1,0 +1,33 @@
+{
+  "participant_id": {
+    "Description": "Unique participant identifier"
+  },
+  "age": {
+    "Description": "Age of the participant at time of testing",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Sex of the participant",
+    "Levels": {
+      "F": "female",
+      "M": "male"
+    }
+  },
+  "hand": {
+    "Description": "Handedness of the participant",
+    "Levels": {
+      "R": "right",
+      "L": "left",
+      "A": "ambidextrous"
+    }
+  },
+  "group": {
+    "Description": "Group the participant belonged to"
+  },
+  "species": {
+    "Description": "Species of the participant (binomial name)"
+  },
+  "source_id": {
+    "Description": "Identifier of the participant in the original files"
+  }
+}

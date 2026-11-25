@@ -1,0 +1,82 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+Fp1	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+Fp2	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+F7	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+F3	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+Fz	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+F4	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+F8	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+FC5	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+FC1	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+FC2	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+FC6	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+T7	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+C3	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+Cz	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+C4	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+T8	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+TP9	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+CP5	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+CP1	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+CP2	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+CP6	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+TP10	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+P7	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+P3	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+Pz	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+P4	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+P8	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+PO9	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+O1	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+Oz	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+O2	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+PO10	EEG	µV	0.016	250.0	ElectroEncephaloGram	500.0	good	n/a
+EMG_AD	EMG	n/a	0.016	250.0	EMG, Anterior Deltoid (source spelling); resampled from 4000 Hz; unit not stated in the source	500.0	good	n/a
+EMG_BR	EMG	n/a	0.016	250.0	EMG, Brachoradial (source spelling); resampled from 4000 Hz; unit not stated in the source	500.0	good	n/a
+EMG_FD	EMG	n/a	0.016	250.0	EMG, Flexor Digitorum (source spelling); resampled from 4000 Hz; unit not stated in the source	500.0	good	n/a
+EMG_CED	EMG	n/a	0.016	250.0	EMG, Common Extensor Digitorum (source spelling); resampled from 4000 Hz; unit not stated in the source	500.0	good	n/a
+EMG_FDI	EMG	n/a	0.016	250.0	EMG, First Dorsal Interosseus (source spelling); resampled from 4000 Hz; unit not stated in the source	500.0	good	n/a
+Ae1	MISC	n/a	0.016	250.0	kin: Ae1 - angle e sensor 1	500.0	good	n/a
+Ae2	MISC	n/a	0.016	250.0	kin: Ae2 - angle e sensor 2	500.0	good	n/a
+Ae3	MISC	n/a	0.016	250.0	kin: Ae3 - angle e sensor 3	500.0	good	n/a
+Ae4	MISC	n/a	0.016	250.0	kin: Ae4 - angle e sensor 4	500.0	good	n/a
+Ar1	MISC	n/a	0.016	250.0	kin: Ar1 - angle r sensor 1	500.0	good	n/a
+Ar2	MISC	n/a	0.016	250.0	kin: Ar2 - angle r sensor 2	500.0	good	n/a
+Ar3	MISC	n/a	0.016	250.0	kin: Ar3 - angle r sensor 3	500.0	good	n/a
+Ar4	MISC	n/a	0.016	250.0	kin: Ar4 - angle r sensor 4	500.0	good	n/a
+Az1	MISC	n/a	0.016	250.0	kin: Az1 - angle z sensor 1	500.0	good	n/a
+Az2	MISC	n/a	0.016	250.0	kin: Az2 - angle z sensor 2	500.0	good	n/a
+Az3	MISC	n/a	0.016	250.0	kin: Az3 - angle z sensor 3	500.0	good	n/a
+Az4	MISC	n/a	0.016	250.0	kin: Az4 - angle z sensor 4	500.0	good	n/a
+FX1	MISC	N	0.016	250.0	kin: FX1 - force x plate 1	500.0	good	n/a
+FX2	MISC	N	0.016	250.0	kin: FX2 - force x plate 2	500.0	good	n/a
+FY1	MISC	N	0.016	250.0	kin: FY1 - force y plate 1	500.0	good	n/a
+FY2	MISC	N	0.016	250.0	kin: FY2 - force y plate 2	500.0	good	n/a
+FZ1	MISC	N	0.016	250.0	kin: FZ1 - force z plate 1	500.0	good	n/a
+FZ2	MISC	N	0.016	250.0	kin: FZ2 - force z plate 2	500.0	good	n/a
+Px1	MISC	n/a	0.016	250.0	kin: Px1 - position x sensor 1	500.0	good	n/a
+Px2	MISC	n/a	0.016	250.0	kin: Px2 - position x sensor 2	500.0	good	n/a
+Px3	MISC	n/a	0.016	250.0	kin: Px3 - position x sensor 3	500.0	good	n/a
+Px4	MISC	n/a	0.016	250.0	kin: Px4 - position x sensor 4	500.0	good	n/a
+Py1	MISC	n/a	0.016	250.0	kin: Py1 - position y sensor 1	500.0	good	n/a
+Py2	MISC	n/a	0.016	250.0	kin: Py2 - position y sensor 2	500.0	good	n/a
+Py3	MISC	n/a	0.016	250.0	kin: Py3 - position y sensor 3	500.0	good	n/a
+Py4	MISC	n/a	0.016	250.0	kin: Py4 - position y sensor 4	500.0	good	n/a
+Pz1	MISC	n/a	0.016	250.0	kin: Pz1 - position z sensor 1	500.0	good	n/a
+Pz2	MISC	n/a	0.016	250.0	kin: Pz2 - position z sensor 2	500.0	good	n/a
+Pz3	MISC	n/a	0.016	250.0	kin: Pz3 - position z sensor 3	500.0	good	n/a
+Pz4	MISC	n/a	0.016	250.0	kin: Pz4 - position z sensor 4	500.0	good	n/a
+TX1	MISC	n/a	0.016	250.0	kin: TX1 - torque x plate 1	500.0	good	n/a
+TX2	MISC	n/a	0.016	250.0	kin: TX2 - torque x plate 2	500.0	good	n/a
+TY1	MISC	n/a	0.016	250.0	kin: TY1 - torque y plate 1	500.0	good	n/a
+TY2	MISC	n/a	0.016	250.0	kin: TY2 - torque y plate 2	500.0	good	n/a
+TZ1	MISC	n/a	0.016	250.0	kin: TZ1 - torque z plate 1	500.0	good	n/a
+TZ2	MISC	n/a	0.016	250.0	kin: TZ2 - torque z plate 2	500.0	good	n/a
+Surface	MISC	n/a	0.016	250.0	env: Surface	500.0	good	n/a
+Weight	MISC	g	0.016	250.0	env: Weight	500.0	good	n/a
+Button	MISC	n/a	0.016	250.0	misc: Button	500.0	good	n/a
+Magnet	MISC	n/a	0.016	250.0	misc: Magnet	500.0	good	n/a
+SurfaceLED	MISC	n/a	0.016	250.0	misc: SurfaceLED	500.0	good	n/a
+ParticipantLED	MISC	n/a	0.016	250.0	misc: ParticipantLED	500.0	good	n/a
+Temperature1	MISC	n/a	0.016	250.0	misc: Temperature1	500.0	good	n/a
+Temperature2	MISC	n/a	0.016	250.0	misc: Temperature2	500.0	good	n/a
