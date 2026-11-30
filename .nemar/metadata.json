@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Luciw2014: WAY-EEG-GAL, EEG, EMG, kinematics and forces during grasp-and-lift trials",
-  "description": "WAY-EEG-GAL is a BIDS conversion of a multimodal dataset in which 12 right-handed participants repeatedly reached for, grasped, lifted and replaced an object whose weight and contact surface changed unpredictably. It contains 32-channel EEG, EMG from five arm muscles, hand and object kinematics, and grip and load forces and torques, together with lift events. The dataset supports research on neural correlates of grasp and lift, sensorimotor control and brain-computer interfaces.",
-  "methods_description": "EEG was recorded from 32 ActiCap electrodes with a BrainAmp amplifier at 5 kHz and stored at 500 Hz through BCI2000. EMG was recorded from five right-arm muscles at 4 kHz. Four Polhemus FASTRAK sensors tracked position and orientation, and two ATI Nano 17 force/torque sensors measured forces on the object. The EEG and the other signals were synchronised with a shared random signal (error of 2 ms or less). For the BIDS version, EMG was resampled to 500 Hz.",
+  "description": "WAY-EEG-GAL is a BIDS conversion of a multimodal recording of twelve right-handed adults performing cued reach, grasp and lift movements with an object whose weight and contact surface changed unpredictably. It combines 32-channel EEG, arm and hand EMG, hand and object kinematics, and contact forces and torques across about 3,900 lifts. The dataset supports research on motor control, grasp force scaling and brain-computer interfaces.",
+  "methods_description": "EEG was recorded with 32 ActiCap electrodes and a BrainAmp amplifier at 5 kHz and stored at 500 Hz through BCI2000. EMG from 5 right-arm muscles was sampled at 4 kHz and resampled to 500 Hz for the BIDS files. Four Polhemus FASTRAK sensors recorded kinematics and two ATI Nano 17 sensors recorded forces, both at 500 Hz. Object weight was 165, 330 or 660 g and the contact surface was sandpaper, suede or silk. Each participant did weight, friction and mixed series. EEG and the other systems were synchronised with a shared random signal (error of 2 ms or less).",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -68,9 +68,8 @@
   ],
   "funding_references": [
     {
-      "funder_name": "European Union FP7",
-      "award_number": "FP7-ICT-288551",
-      "award_title": "WAY: Wearable interfaces for hAnd function recoverY"
+      "funder_name": "European Union FP7 project WAY",
+      "award_number": "FP7-ICT-288551"
     },
     {
       "funder_name": "Swedish Research Council",
@@ -78,11 +77,11 @@
     },
     {
       "funder_name": "Deutsche Forschungsgemeinschaft",
-      "award_number": "SO932-2"
+      "award_number": "DFG SO932-2"
     },
     {
       "funder_name": "German Federal Ministry of Education and Research",
-      "award_number": "16SV5840 and 01GQ0831"
+      "award_number": "BMBF 16SV5840 and 01GQ0831"
     }
   ],
   "resource_type_general": "Dataset",
@@ -102,5 +101,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "36befacc1ee216867e53b9281ab7729134a1dcfb47af20019dddab2202d401d7"
+  "source_hash": "6053bfc74b8a680e940a2e3ac476d1edd71ea048986b3b18c74b4ff2610789ec"
 }
