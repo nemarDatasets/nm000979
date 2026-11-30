@@ -1,4 +1,4 @@
-# Luciw2014: WAY-EEG-GAL, grasp-and-lift EEG with EMG, kinematics and forces
+# Luciw2014: WAY-EEG-GAL, EEG, EMG, kinematics and forces during grasp-and-lift trials
 
 Twelve people reached for a small object, grasped it between index finger and thumb, lifted it
 and put it back, several hundred times each, while the weight and the contact surface of the
@@ -15,7 +15,7 @@ forces on the object were recorded together. BIDS conversion of the WAY-EEG-GAL 
 - **Subjects**: 12
 - **Recordings**: 10 per subject (9 lifting series with all signals and events, 1 series with EEG only)
 - **Lifts with events**: 3528 (the paper counts 3,936 lifts including the EEG-only series)
-- **License**: CC BY 4.0 (figshare collection); the figshare items that hold the files are marked CC0
+- **License**: CC0-1.0. The 12 figshare items of collection 10.6084/m9.figshare.c.988376 that hold the files (one item per participant) are each released under CC0; the collection page itself lists no licence. This copy is released under CC0-1.0 (LICENSE, dataset_description.json License).
 
 ## Acquisition
 

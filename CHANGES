@@ -1,2 +1,8 @@
+1.0.2 2026-11-30
+  - README title set to the dataset Name "Luciw2014: WAY-EEG-GAL, EEG, EMG, kinematics and forces during grasp-and-lift trials" (it was "Luciw2014: WAY-EEG-GAL, grasp-and-lift EEG with EMG, kinematics and forces").
+  - Licence named identically in all three places: dataset_description.json License CC0-1.0 (unchanged), LICENSE (now the legal code of CC0-1.0) and README.md (now CC0-1.0); LICENSE and README.md named another licence before. The 12 figshare items of the source collection are each released under CC0-1.0.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.2 (it was missing or behind the newest CHANGES entry 1.0.1).
+
 1.0.1 2026-11-29
   - License corrected to CC0-1.0 to match the source files on figshare
