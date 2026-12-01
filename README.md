@@ -140,3 +140,16 @@ electroencephalography. Scientific Data 6:103. https://doi.org/10.1038/s41597-01
 
 ---
 Converted with mne-bids by `code/luciw2014_to_bids.py`.
+
+## Citation and contact
+
+Matthew D. Luciw, Ewa Jarocka, Benoni B. Edin. "Luciw2014: WAY-EEG-GAL, EEG, EMG, kinematics and forces during grasp-and-lift trials". https://doi.org/10.6084/m9.figshare.c.988376. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Ethical Committee at Umeå University.
+
+## At a glance
+
+- 12 participant(s); task(s): graspandlift (conversion is signal-identical; details in Conversion below).
