@@ -1,11 +1,13 @@
 {
   "onset": {
     "Description": "Onset of the event from the first stored sample.",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event onset"
   },
   "duration": {
     "Description": "Duration of the event; 0 marks an instant.",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event duration"
   },
   "trial_type": {
     "Description": "Name of the event.",
@@ -31,10 +33,12 @@
       "thumb_release": "The thumb lets go of the object.",
       "both_released": "Both digits have let go of the object.",
       "hand_stop": "The hand is back at rest."
-    }
+    },
+    "LongName": "Event category"
   },
   "sample": {
-    "Description": "Onset of the event in samples; the first sample is 0."
+    "Description": "Onset of the event in samples; the first sample is 0.",
+    "LongName": "Event sample"
   },
   "source_column": {
     "Description": "Column of P.AllLifts (sourcedata, P<X>_AllLifts.mat) that holds the time of this event."
