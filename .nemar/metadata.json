@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Luciw2014: WAY-EEG-GAL, EEG, EMG, kinematics and forces during grasp-and-lift trials",
-  "description": "WAY-EEG-GAL is a multimodal dataset of twelve right-handed adults who repeatedly reached for, grasped, lifted and replaced an object while its weight and contact surface changed unpredictably. It contains 32-channel EEG, arm and hand EMG, hand and object kinematics, and contact forces and torques, across about 3,500 lifts with annotated events. This BIDS conversion supports research on motor control, grasp planning and brain-computer interfaces.",
-  "methods_description": "EEG was recorded with 32 ActiCap electrodes and a BrainAmp amplifier at 5 kHz, stored at 500 Hz through BCI2000. EMG was recorded from five right-arm muscles at 4 kHz and resampled to 500 Hz. Four Polhemus FASTRAK sensors tracked the object, index finger, thumb and wrist, and two ATI Nano 17 sensors measured forces and torques on the contact plates. EEG and the other systems were synchronised with a shared random signal (error of 2 ms or less). Participants performed weight, friction and mixed series of lifts of an object weighing 165, 330 or 660 g with sandpaper, suede or silk contact surfaces.",
+  "description": "WAY-EEG-GAL is a BIDS conversion of a multimodal dataset in which twelve right-handed adults repeatedly reached for, grasped, lifted and replaced an object whose weight and contact surface changed unpredictably between trials. The recordings combine 32-channel EEG, EMG from five arm muscles, hand and object kinematics, and grip and load forces, with event annotations for each lift phase. The dataset supports research on sensorimotor control, grasp-related brain activity and brain-computer interfaces.",
+  "methods_description": "EEG was recorded with 32 ActiCap electrodes and a BrainAmp amplifier at 5 kHz and stored at 500 Hz through BCI2000. EMG from five right-arm muscles was sampled at 4 kHz and resampled to 500 Hz for the conversion. Four Polhemus FASTRAK sensors tracked the object, index finger, thumb and wrist, and two ATI Nano 17 force/torque sensors in the object measured forces. The EEG and the other systems were synchronised with a shared random signal, with an error of 2 ms or less.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -78,11 +78,11 @@
     },
     {
       "funder_name": "Deutsche Forschungsgemeinschaft",
-      "award_number": "DFG SO932-2"
+      "award_number": "SO932-2"
     },
     {
       "funder_name": "German Federal Ministry of Education and Research",
-      "award_number": "BMBF 16SV5840 and 01GQ0831"
+      "award_number": "16SV5840 and 01GQ0831"
     }
   ],
   "resource_type_general": "Dataset",
@@ -102,5 +102,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a3c041a21cf9e26e5cbb53ed1e6a1304b4f036c305dd37096aa3a80275a06f43"
+  "source_hash": "523b15961c3ea106caea02b6733f4f517d8e19dfbb00cba46433cf8c7eaeed26"
 }
