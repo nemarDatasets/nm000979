@@ -188,7 +188,6 @@ PARTICIPANT_COLUMNS = {
     },
     "group": {"Description": "Group the participant belonged to"},
     "species": {"Description": "Species of the participant (binomial name)"},
-    "source_id": {"Description": "Identifier of the participant in the original files"},
 }
 
 
@@ -199,5 +198,5 @@ def participants_table(rows):
         if column not in frame:
             frame[column] = "n/a"
     frame["species"] = "homo sapiens"
-    first = ["participant_id", "age", "sex", "hand", "group", "species", "source_id"]
+    first = ["participant_id", "age", "sex", "hand", "group", "species"]
     return frame[first + [c for c in frame.columns if c not in first]]

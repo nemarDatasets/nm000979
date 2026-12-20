@@ -1,3 +1,8 @@
+1.0.7	2026-12-20
+  - Unified CC0-1.0 license across README.md, sourcedata/README.md, sourcedata/sourcedata_provenance.json, code/fetch.py, and official LICENSE.
+  - Updated README.md citation title to match dataset_description.json Name, removed reuse-restriction boilerplate and broken Conversion link, and stated both 81-channel and 32-channel recording counts.
+  - Cleaned CHANGES 1.0.4 wording and aligned code/common.py participant columns with participants.tsv.
+
 1.0.6	2026-12-20
   - Write official NEMAR CC0-1.0 LICENSE file matching dataset_description.json and README.md, synchronize code/luciw2014_to_bids.py metadata (Name, License, SourceDatasets Version, participants columns), normalize CHANGES headers to tab-delimited format, and remove reference to absent code/events_code_table.json.
 
@@ -5,7 +10,7 @@
   - Align Name with upstream title, pin SourceDatasets[0].Version, remove non-official LICENSE file, remove source_id crosswalk from participants.tsv, sanitize code/run.sh paths, and state 120 recordings in README.md.
 
 1.0.4	2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper from the upstream record and associated paper.
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record and associated paper.
 
 1.0.3	2026-12-01
   - Enrichment: SourceDatasets DOI bare.

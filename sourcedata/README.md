@@ -6,7 +6,7 @@ The folder keeps their provenance record.
 - Source: https://doi.org/10.6084/m9.figshare.c.988376
 - Retrieved: 2026-11-23
 - Files: 0 (0.0 MB)
-- License: CC BY 4.0 (figshare collection); the figshare items that hold the files are marked CC0
+- License: CC0-1.0 (each of the 12 figshare items holding the data files is released under CC0-1.0)
 
 File contents and names are byte-for-byte as retrieved. Per-file SHA-256 checksums,
 the checksums published by the repository and the download URLs are in

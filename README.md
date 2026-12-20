@@ -63,7 +63,7 @@ competition): it is the EEG-only recording here.
   the source (`HS_P<X>_S<N>.mat`, the continuous files); run 10 is the EEG-only series
   (`HS_P<X>_ST.mat`). Run numbers are the series numbers of the source files; the order in which
   the series were recorded is in Supplementary File 1 of the paper.
-- Runs 01 to 09 hold 81 channels: 32 EEG, 5 EMG (`EMG_AD`, `EMG_BR`, `EMG_FD`, `EMG_CED`,
+- Runs 01 to 09 hold 81 channels (and run 10 holds 32 EEG-only channels): 32 EEG, 5 EMG (`EMG_AD`, `EMG_BR`, `EMG_FD`, `EMG_CED`,
   `EMG_FDI`), 36 kinematic and force channels, 2 object-state channels and 6 other channels.
   `*_channels.tsv` gives the name of every channel in the source.
   - `Px`, `Py`, `Pz`, `Ae`, `Ar`, `Az` with sensor number 1 (object), 2 (index finger), 3 (thumb),
@@ -143,18 +143,18 @@ Converted with mne-bids by `code/luciw2014_to_bids.py`.
 
 ## Citation and contact
 
-Matthew D. Luciw, Ewa Jarocka, Benoni B. Edin. "Luciw2014: WAY-EEG-GAL, EEG, EMG, kinematics and forces during grasp-and-lift trials". https://doi.org/10.6084/m9.figshare.c.988376. This deposit is a signal-identical BIDS conversion of that release.
+Matthew D. Luciw, Ewa Jarocka, Benoni B. Edin. "WAY-EEG-GAL: Multi-channel EEG Recordings During 3,936 Grasp and Lift Trials with Varying Weight and Friction". https://doi.org/10.6084/m9.figshare.c.988376. This deposit is a BIDS derivative conversion of that release (EEG scaled to microvolts and EMG resampled from 4000 Hz to 500 Hz; see Conversion Notes).
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC0-1.0 (matching the 12 CC0-1.0 Figshare items in collection https://doi.org/10.6084/m9.figshare.c.988376; official legal code in LICENSE).
 - Ethics approvals recorded in dataset_description.json: Ethical Committee at Umeå University.
 
 ## At a glance
 
-- 12 participant(s); task(s): graspandlift (conversion is signal-identical; details in Conversion below).
+- 12 participant(s); 120 BDF recordings (10 runs per participant: runs 01-09 with 81 channels and run 10 with 32 EEG-only channels, all at 500 Hz); task: graspandlift (see Conversion Notes above).
 
 ## Dataset Summary
 
 - Subjects: 12
-- Recordings: 120 recordings (`.bdf`, 500 Hz)
+- Recordings: 120 recordings (`.bdf`, 500 Hz; 81 channels in runs 01-09, 32 channels in run 10)

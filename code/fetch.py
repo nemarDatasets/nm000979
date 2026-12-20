@@ -79,7 +79,7 @@ def mendeley_files(dataset_id, version):
                     algo="sha256",
                     checksum=details["sha256_hash"],
                     source=f"https://doi.org/10.17632/{dataset_id}.{version}",
-                    license="CC BY 4.0",
+                    license="CC0-1.0",
                 )
             )
     return files

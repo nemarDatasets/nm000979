@@ -2,7 +2,7 @@
  "retrieved": "2026-11-23",
  "retrieved_by": "code/fetch.py (checksums verified against the repository's values)",
  "source": "https://doi.org/10.6084/m9.figshare.c.988376",
- "license": "CC BY 4.0 (figshare collection); the figshare items that hold the files are marked CC0",
+ "license": "CC0-1.0 (each of the 12 figshare items holding the data files is released under CC0-1.0)",
  "not_copied": [
   "P10.zip",
   "P2.zip",

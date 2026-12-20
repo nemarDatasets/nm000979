@@ -203,7 +203,7 @@ def convert(only=None):
             "Deutsche Forschungsgemeinschaft (DFG SO932-2)",
             "German Federal Ministry of Education and Research (BMBF 16SV5840 and 01GQ0831)",
         ],
-        "EthicsApprovals": ["Ethical Committee at Umea University"],
+        "EthicsApprovals": ["Ethical Committee at Umeå University"],
         "ReferencesAndLinks": ["https://doi.org/10.1038/sdata.2014.47", "https://doi.org/10.6084/m9.figshare.c.988376",
                                "https://github.com/luciw/way-eeg-gal-utilities"],
         "SourceDatasets": [{"DOI": "10.6084/m9.figshare.c.988376", "URL": "https://doi.org/10.6084/m9.figshare.c.988376", "Version": "1.0.0"}],
@@ -256,7 +256,7 @@ names are standard 10-20 names, and the authors' utilities
 
 Twelve right-handed adults (8 female, 19 to 35 years old). The source gives no age or sex per
 participant. All signed a consent form in accordance with the Declaration of Helsinki; the
-Ethical Committee at Umea University approved the procedures.
+Ethical Committee at Umeå University approved the procedures.
 
 ## Experimental Protocol
 
