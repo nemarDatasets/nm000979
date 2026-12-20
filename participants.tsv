@@ -1,13 +1,13 @@
-participant_id	age	sex	hand	group	species	source_id
-sub-01	n/a	n/a	R	healthy	homo sapiens	P1
-sub-02	n/a	n/a	R	healthy	homo sapiens	P2
-sub-03	n/a	n/a	R	healthy	homo sapiens	P3
-sub-04	n/a	n/a	R	healthy	homo sapiens	P4
-sub-05	n/a	n/a	R	healthy	homo sapiens	P5
-sub-06	n/a	n/a	R	healthy	homo sapiens	P6
-sub-07	n/a	n/a	R	healthy	homo sapiens	P7
-sub-08	n/a	n/a	R	healthy	homo sapiens	P8
-sub-09	n/a	n/a	R	healthy	homo sapiens	P9
-sub-10	n/a	n/a	R	healthy	homo sapiens	P10
-sub-11	n/a	n/a	R	healthy	homo sapiens	P11
-sub-12	n/a	n/a	R	healthy	homo sapiens	P12
+participant_id	age	sex	hand	group	species
+sub-01	n/a	n/a	R	healthy	homo sapiens
+sub-02	n/a	n/a	R	healthy	homo sapiens
+sub-03	n/a	n/a	R	healthy	homo sapiens
+sub-04	n/a	n/a	R	healthy	homo sapiens
+sub-05	n/a	n/a	R	healthy	homo sapiens
+sub-06	n/a	n/a	R	healthy	homo sapiens
+sub-07	n/a	n/a	R	healthy	homo sapiens
+sub-08	n/a	n/a	R	healthy	homo sapiens
+sub-09	n/a	n/a	R	healthy	homo sapiens
+sub-10	n/a	n/a	R	healthy	homo sapiens
+sub-11	n/a	n/a	R	healthy	homo sapiens
+sub-12	n/a	n/a	R	healthy	homo sapiens

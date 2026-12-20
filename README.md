@@ -1,4 +1,4 @@
-# Luciw2014: WAY-EEG-GAL, EEG, EMG, kinematics and forces during grasp-and-lift trials
+# WAY-EEG-GAL: Multi-channel EEG Recordings During 3,936 Grasp and Lift Trials with Varying Weight and Friction
 
 Twelve people reached for a small object, grasped it between index finger and thumb, lifted it
 and put it back, several hundred times each, while the weight and the contact surface of the
@@ -153,3 +153,8 @@ Matthew D. Luciw, Ewa Jarocka, Benoni B. Edin. "Luciw2014: WAY-EEG-GAL, EEG, EMG
 ## At a glance
 
 - 12 participant(s); task(s): graspandlift (conversion is signal-identical; details in Conversion below).
+
+## Dataset Summary
+
+- Subjects: 12
+- Recordings: 120 recordings (`.bdf`, 500 Hz)
