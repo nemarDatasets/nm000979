@@ -189,11 +189,11 @@ def convert(only=None):
     if only:
         return
     participants = participants_table(
-        [dict(participant_id=f"sub-{p:02d}", hand="R", group="healthy", source_id=f"P{p}") for p in range(1, 13)]
+        [dict(participant_id=f"sub-{p:02d}", hand="R", group="healthy") for p in range(1, 13)]
     )
     description = {
-        "Name": "Luciw2014: WAY-EEG-GAL, EEG, EMG, kinematics and forces during grasp-and-lift trials",
-        "License": "CC-BY-4.0",
+        "Name": "WAY-EEG-GAL: Multi-channel EEG Recordings During 3,936 Grasp and Lift Trials with Varying Weight and Friction",
+        "License": "CC0-1.0",
         "Authors": ["Matthew D. Luciw", "Ewa Jarocka", "Benoni B. Edin"],
         "HowToAcknowledge": "Cite Luciw, M. D., Jarocka, E., Edin, B. B. (2014). Multi-channel EEG recordings during 3,936 grasp "
                             "and lift trials with varying weight and friction. Scientific Data 1:140047. doi:10.1038/sdata.2014.47",
@@ -206,7 +206,7 @@ def convert(only=None):
         "EthicsApprovals": ["Ethical Committee at Umea University"],
         "ReferencesAndLinks": ["https://doi.org/10.1038/sdata.2014.47", "https://doi.org/10.6084/m9.figshare.c.988376",
                                "https://github.com/luciw/way-eeg-gal-utilities"],
-        "SourceDatasets": [{"DOI": "doi:10.6084/m9.figshare.c.988376", "URL": "https://doi.org/10.6084/m9.figshare.c.988376"}],
+        "SourceDatasets": [{"DOI": "10.6084/m9.figshare.c.988376", "URL": "https://doi.org/10.6084/m9.figshare.c.988376", "Version": "1.0.0"}],
         "Keywords": ["EEG", "EMG", "grasp and lift", "reach to grasp", "motor control", "kinematics", "grip force", "brain-computer interface"],
         "PublicationYear": 2014,
     }
@@ -215,7 +215,7 @@ def convert(only=None):
 
 
 README = """
-# Luciw2014: WAY-EEG-GAL, grasp-and-lift EEG with EMG, kinematics and forces
+# WAY-EEG-GAL: Multi-channel EEG Recordings During 3,936 Grasp and Lift Trials with Varying Weight and Friction
 
 Twelve people reached for a small object, grasped it between index finger and thumb, lifted it
 and put it back, several hundred times each, while the weight and the contact surface of the
@@ -232,7 +232,7 @@ forces on the object were recorded together. BIDS conversion of the WAY-EEG-GAL 
 - **Subjects**: 12
 - **Recordings**: 10 per subject (9 lifting series with all signals and events, 1 series with EEG only)
 - **Lifts with events**: N_LIFTS (the paper counts 3,936 lifts including the EEG-only series)
-- **License**: CC BY 4.0 (figshare collection); the figshare items that hold the files are marked CC0
+- **License**: CC0-1.0 (matching the 12 figshare items holding the data files)
 
 ## Acquisition
 

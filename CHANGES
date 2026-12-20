@@ -1,21 +1,24 @@
+1.0.6	2026-12-20
+  - Write official NEMAR CC0-1.0 LICENSE file matching dataset_description.json and README.md, synchronize code/luciw2014_to_bids.py metadata (Name, License, SourceDatasets Version, participants columns), normalize CHANGES headers to tab-delimited format, and remove reference to absent code/events_code_table.json.
+
 1.0.5	2026-12-20
   - Align Name with upstream title, pin SourceDatasets[0].Version, remove non-official LICENSE file, remove source_id crosswalk from participants.tsv, sanitize code/run.sh paths, and state 120 recordings in README.md.
 
-1.0.4 2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+1.0.4	2026-12-06
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper from the upstream record and associated paper.
 
-1.0.3 2026-12-01
+1.0.3	2026-12-01
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-11-30
+1.0.2	2026-11-30
   - README title set to the dataset Name "Luciw2014: WAY-EEG-GAL, EEG, EMG, kinematics and forces during grasp-and-lift trials" (it was "Luciw2014: WAY-EEG-GAL, grasp-and-lift EEG with EMG, kinematics and forces").
   - Licence named identically in all three places: dataset_description.json License CC0-1.0 (unchanged), LICENSE (now the legal code of CC0-1.0) and README.md (now CC0-1.0); LICENSE and README.md named another licence before. The 12 figshare items of the source collection are each released under CC0-1.0.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.2 (it was missing or behind the newest CHANGES entry 1.0.1).
 
-1.0.1 2026-11-29
+1.0.1	2026-11-29
   - License corrected to CC0-1.0 to match the source files on figshare

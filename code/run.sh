@@ -4,7 +4,7 @@
 # extra packages (edfio, bids-validator-deno, openpyxl) live in $DATA/pydeps.
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
-export NEMAR_SIX_DATA=<WORK_DIR>
+export NEMAR_SIX_DATA=<PATH_TO_DATA>
 exec python -I -c '
 import runpy, sys
 sys.path.insert(0, sys.argv[2])  # this folder

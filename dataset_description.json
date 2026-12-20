@@ -9,7 +9,7 @@
     "Benoni B. Edin"
   ],
   "HowToAcknowledge": "Cite Luciw, M. D., Jarocka, E., Edin, B. B. (2014). Multi-channel EEG recordings during 3,936 grasp and lift trials with varying weight and friction. Scientific Data 1:140047. doi:10.1038/sdata.2014.47 The authors ask that any researcher who uses these data acknowledges WAY (FP7-ICT-288551) in any resulting presentation or publication.",
-  "Acknowledgements": "From the Acknowledgements of Luciw et al. (2014): the lifting object and all technologies associated with it were designed and manufactured by G\u00f6ran Westling, Anders B\u00e4ckstr\u00f6m and Per Utsi (Department of Integrative Medical Biology, Ume\u00e5 University). EMG electrodes were mounted by Carola Hj\u00e4lt\u00e9n and Ewa Jarocka. Surjo Soekadar made available the EEG recording equipment. The ActiCap was applied by Farid Shiman and Paulo Rog\u00e9rio. Rupesh Srivastava created scripts for importing to EEGLAB.",
+  "Acknowledgements": "From the Acknowledgements of Luciw et al. (2014): the lifting object and all technologies associated with it were designed and manufactured by Göran Westling, Anders Bäckström and Per Utsi (Department of Integrative Medical Biology, Umeå University). EMG electrodes were mounted by Carola Hjältén and Ewa Jarocka. Surjo Soekadar made available the EEG recording equipment. The ActiCap was applied by Farid Shiman and Paulo Rogério. Rupesh Srivastava created scripts for importing to EEGLAB.",
   "Funding": [
     "European Union FP7 project WAY (FP7-ICT-288551)",
     "Swedish Research Council (VR 2011-3128)",
@@ -17,7 +17,7 @@
     "German Federal Ministry of Education and Research (BMBF 16SV5840 and 01GQ0831)"
   ],
   "EthicsApprovals": [
-    "Ethical Committee at Ume\u00e5 University"
+    "Ethical Committee at Umeå University"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1038/sdata.2014.47",
@@ -54,5 +54,5 @@
       "Description": "Conversion script in code/ (with common.py and fetch.py). Changes to the data: EEG scaled from units of 0.1 microvolt; EMG resampled from 4000 Hz to 500 Hz (polyphase filter) so that all channels share one rate; BDF files hold whole seconds, so a file can end with up to one second of added samples marked BAD_ACQ_SKIP; event times are StartTime - 2 + t of the authors' lift table (see README). The 12 original zip files were removed from sourcedata/ on 2026-11-24 because their MATLAB files hold the initials of the participants."
     }
   ],
-  "Version": "1.0.5"
+  "Version": "1.0.6"
 }
