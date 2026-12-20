@@ -89,7 +89,7 @@ def preserve_dataset_files(root):
 def copy_sourcedata(root, source_name, skip=(), source=None, license_name=None):
     """Copy the original files into sourcedata/ and record where they came from."""
     out = root / "sourcedata"
-    prov_path = out / "sourcedata_provenance.json"
+    prov_path = out / "source_manifest.json"
     # Preserve curated provenance if identifier-containing files were already removed by compliance pass
     if prov_path.exists():
         existing = json.loads(prov_path.read_text())
@@ -129,7 +129,7 @@ def copy_sourcedata(root, source_name, skip=(), source=None, license_name=None):
         "total_bytes": total,
         "files": files,
     }
-    (out / "sourcedata_provenance.json").write_text(json.dumps(provenance, indent=1))
+    (out / "source_manifest.json").write_text(json.dumps(provenance, indent=1))
     (out / "README.md").write_text(
         "# sourcedata: original distribution\n\n"
         "Unmodified original files of this dataset as distributed upstream. They are included\n"
@@ -140,7 +140,7 @@ def copy_sourcedata(root, source_name, skip=(), source=None, license_name=None):
         f"- License: {provenance['license']}\n\n"
         "File contents and names are byte-for-byte as retrieved. Per-file SHA-256 checksums,\n"
         "the checksums published by the repository and the download URLs are in\n"
-        "`sourcedata_provenance.json`.\n"
+        "`source_manifest.json`.\n"
     )
 
 
