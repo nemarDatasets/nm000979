@@ -10,7 +10,7 @@ The folder keeps their provenance record.
 
 File contents and names are byte-for-byte as retrieved. Per-file SHA-256 checksums,
 the checksums published by the repository and the download URLs are in
-`sourcedata_provenance.json`.
+`source_manifest.json`.
 
 ## Not included
 
@@ -18,5 +18,5 @@ the checksums published by the repository and the download URLs are in
 were removed from this folder on 2026-11-24. Their MATLAB files hold the initials of the
 participant in the field `name`, which are not redistributed here. The BIDS recordings do not
 carry the initials. The names, sizes, checksums and download URLs of the removed files stay in
-`sourcedata_provenance.json` (`removed_files`), and the files remain available from the
+`source_manifest.json` (`removed_files`), and the files remain available from the
 figshare collection (https://doi.org/10.6084/m9.figshare.c.988376).
