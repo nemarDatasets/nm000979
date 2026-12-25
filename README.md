@@ -1,7 +1,5 @@
 # WAY-EEG-GAL: Multi-channel EEG Recordings During 3,936 Grasp and Lift Trials with Varying Weight and Friction
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
 Twelve people reached for a small object, grasped it between index finger and thumb, lifted it
 and put it back, several hundred times each, while the weight and the contact surface of the
 object changed without warning. EEG, arm and hand EMG, the position of hand and object and the
@@ -80,13 +78,10 @@ competition): it is the EEG-only recording here.
   `both_start_load_phase`, `lift_off`, `replace`, `both_released`, ...). Every row also gives the
   lift number, the weight and surface of that lift (with the codes of the source) and the kind
   of series. `*_events.json` describes all names.
-- `sourcedata/`: only the provenance record of the original files (names, sizes, checksums and
-  download URLs of the twelve zip files, one per participant). The zip files themselves are not
-  included, because their MATLAB files hold the initials of the participants (see Conversion
-  Notes). They hold the continuous files (HS), the files cut into one window per lift (WS) and
-  the lift table (`P<X>_AllLifts.mat`), which also has per-lift measures (largest forces,
-  durations of the phases) that are not repeated here. All are available from the figshare
-  collection.
+- The original source files are not part of this dataset. The twelve zip files (one per
+  participant) are available from the figshare collection. They hold the continuous files (HS),
+  the files cut into one window per lift (WS) and the lift table (`P<X>_AllLifts.mat`), which
+  also has per-lift measures (largest forces, durations of the phases) that are not repeated here.
 - `code/`: the conversion scripts.
 
 ## Conversion Notes
@@ -111,8 +106,7 @@ competition): it is the EEG-only recording here.
 - The two columns `tPeakVelHandReach` and `tPeakVelHandRetract` of the lift table do not hold
   times (their values are far outside the lift window) and were not turned into events.
 - The source files hold the initials of the participant in the field `name`. The initials are
-  not copied into the BIDS files, and for this reason the twelve original zip files were
-  removed from `sourcedata/` (2026-11-24).
+  not copied into the BIDS files.
 
 ## Funding and Acknowledgements
 
@@ -147,10 +141,13 @@ Converted with mne-bids by `code/luciw2014_to_bids.py`.
 
 Matthew D. Luciw, Ewa Jarocka, Benoni B. Edin. "WAY-EEG-GAL: Multi-channel EEG Recordings During 3,936 Grasp and Lift Trials with Varying Weight and Friction". https://doi.org/10.6084/m9.figshare.c.988376. This deposit is a BIDS derivative conversion of that release (EEG scaled to microvolts and EMG resampled from 4000 Hz to 500 Hz; see Conversion Notes).
 
-## Licence and ethics status (2026-12-01)
+## Source
 
-- Licence recorded for this deposit: CC0-1.0 (matching the 12 CC0-1.0 Figshare items in collection https://doi.org/10.6084/m9.figshare.c.988376; official legal code in LICENSE).
-- Ethics approvals recorded in dataset_description.json: Ethical Committee at Umeå University.
+figshare collection, version 1.0.0 in `SourceDatasets`: https://doi.org/10.6084/m9.figshare.c.988376
+
+## Ethics
+
+"The experimental procedures were approved by the Ethical Committee at Umeå University." (Luciw et al. 2014, https://doi.org/10.1038/sdata.2014.47). Participants signed a consent form.
 
 ## At a glance
 
