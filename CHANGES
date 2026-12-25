@@ -1,4 +1,5 @@
 1.0.8	2026-12-20
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Renamed sourcedata provenance manifest to sourcedata/source_manifest.json and updated references in sourcedata/README.md and code/fetch.py.
 
 1.0.7	2026-12-20

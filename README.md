@@ -1,5 +1,7 @@
 # WAY-EEG-GAL: Multi-channel EEG Recordings During 3,936 Grasp and Lift Trials with Varying Weight and Friction
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 Twelve people reached for a small object, grasped it between index finger and thumb, lifted it
 and put it back, several hundred times each, while the weight and the contact surface of the
 object changed without warning. EEG, arm and hand EMG, the position of hand and object and the
