@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "WAY-EEG-GAL: Multi-channel EEG Recordings During 3,936 Grasp and Lift Trials with Varying Weight and Friction",
-  "description": "WAY-EEG-GAL is a BIDS conversion of a dataset in which twelve right-handed participants reached for, grasped, and lifted an object with the index finger and thumb. The object's weight (165, 330 or 660 g) and contact surface (sandpaper, suede or silk) changed unpredictably between trials. The recordings combine 32-channel EEG, EMG from five arm muscles, hand and object kinematics, and grip and load forces. The dataset supports research on motor control, sensorimotor processing and brain-computer interfaces.",
-  "methods_description": "EEG was recorded from 32 ActiCap electrodes with a BrainAmp amplifier through BCI2000. It was sampled at 5 kHz and stored at 500 Hz. EMG from five right-arm muscles was sampled at 4 kHz and resampled to 500 Hz for the BIDS files. Four Polhemus FASTRAK sensors recorded kinematics, and two ATI Nano 17 force/torque sensors recorded contact forces, both at 500 Hz. The EEG and the other signals were synchronized with a shared random signal (error of 2 ms or less). Each participant completed weight, friction and mixed series of lifts with a cue LED.",
+  "description": "WAY-EEG-GAL is a multimodal dataset from twelve right-handed participants who repeatedly reached for, grasped, lifted and replaced an object whose weight and contact surface changed unpredictably between trials. It contains 32-channel EEG, arm and hand EMG, hand and object kinematics, contact forces and object-state signals across 10 recordings per participant. The dataset supports research on human motor control, grasp-and-lift dynamics, and brain-computer interfaces. This is a BIDS conversion of the original figshare release.",
+  "methods_description": "EEG was recorded with 32 ActiCap electrodes and a BrainAmp amplifier (sampled at 5 kHz, stored at 500 Hz) through BCI2000. EMG was recorded from 5 right-arm muscles at 4 kHz. Four Polhemus FASTRAK sensors recorded kinematics, and two ATI Nano 17 force/torque sensors recorded forces at 500 Hz. The EEG and the other recording systems were synchronised with a shared random signal (error of 2 ms or less). Participants lifted an object weighing 165, 330 or 660 g with sandpaper, suede or silk contact plates, in weight, friction and mixed series.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,10 +25,10 @@
       "term": "motor control"
     },
     {
-      "term": "grip force"
+      "term": "kinematics"
     },
     {
-      "term": "kinematics"
+      "term": "grip force"
     },
     {
       "term": "brain-computer interface"
@@ -70,7 +70,7 @@
     {
       "funder_name": "European Union FP7",
       "award_number": "FP7-ICT-288551",
-      "award_title": "WAY (Wearable interfaces for hAnd function recoverY)"
+      "award_title": "WAY"
     },
     {
       "funder_name": "Swedish Research Council",
@@ -78,15 +78,11 @@
     },
     {
       "funder_name": "Deutsche Forschungsgemeinschaft",
-      "award_number": "SO932-2"
+      "award_number": "DFG SO932-2"
     },
     {
       "funder_name": "German Federal Ministry of Education and Research",
-      "award_number": "16SV5840"
-    },
-    {
-      "funder_name": "German Federal Ministry of Education and Research",
-      "award_number": "01GQ0831"
+      "award_number": "BMBF 16SV5840 and 01GQ0831"
     }
   ],
   "resource_type_general": "Dataset",
@@ -106,5 +102,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "242b6539e10c525f9f193effa796f0c3051b2575851ca822eac47362ee88156b"
+  "source_hash": "8a656c94cba21728fef5d166dcb6c23edd328d7ca5c2c03b5f182e9582856173"
 }
