@@ -322,8 +322,7 @@ competition): it is the EEG-only recording here.
   with a `BAD_ACQ_SKIP` annotation.
 - The two columns `tPeakVelHandReach` and `tPeakVelHandRetract` of the lift table do not hold
   times (their values are far outside the lift window) and were not turned into events.
-- The source files hold the initials of the participant in the field `name`; they are not copied
-  into the BIDS files (they remain in the original files under `sourcedata/`).
+- In the BIDS files, participants are identified only by the neutral labels `sub-XX`.
 
 ## References
 
