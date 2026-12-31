@@ -54,5 +54,6 @@
       "Description": "Conversion script in code/ (with common.py and fetch.py). Changes to the data: EEG scaled from units of 0.1 microvolt; EMG resampled from 4000 Hz to 500 Hz (polyphase filter) so that all channels share one rate; BDF files hold whole seconds, so a file can end with up to one second of added samples marked BAD_ACQ_SKIP; event times are StartTime - 2 + t of the authors' lift table (see README). The original source files are not included."
     }
   ],
-  "Version": "1.0.9"
+  "Version": "1.0.9",
+  "DatasetDOI": "10.82901/nemar.nm000979"
 }
