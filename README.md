@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000979-blue)](https://doi.org/10.82901/nemar.nm000979)
+
 # WAY-EEG-GAL: Multi-channel EEG Recordings During 3,936 Grasp and Lift Trials with Varying Weight and Friction
 
 Twelve people reached for a small object, grasped it between index finger and thumb, lifted it
